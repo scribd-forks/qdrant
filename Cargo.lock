@@ -5292,6 +5292,7 @@ dependencies = [
  "portable-atomic",
  "rand 0.9.3",
  "thiserror 2.0.21",
+ "tokio",
 ]
 
 [[package]]
